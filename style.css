@@ -1,0 +1,468 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #09090b;
+    color: #f4f4f5;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    padding: 32px 20px;
+}
+
+.pagina {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 36px;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: #f4f4f5;
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+
+h3 {
+    color: #3b82f6;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+h4 {
+    color: #10b981;
+    font-size: 16px;
+    margin-top: 14px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #a1a1aa;
+    margin-bottom: 14px;
+}
+
+strong {
+    color: #f4f4f5;
+}
+
+ul {
+    padding-left: 20px;
+    color: #a1a1aa;
+    margin-bottom: 14px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #27272a;
+    margin: 28px 0;
+}
+
+.top {
+    position: relative;
+    background-color: #141418;
+    border: 1px solid #27272a;
+    border-radius: 20px;
+    padding: 36px 28px;
+    text-align: center;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.capa {
+    width: 240px;
+    max-width: 100%;
+    border-radius: 16px;
+    border: 2px solid #27272a;
+    margin-bottom: 20px;
+    transition: 0.4s;
+}
+
+.capa:hover {
+    border-color: #3b82f6;
+    transform: scale(1.03);
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+section {
+    position: static;
+    background-color: #141418;
+    border: 1px solid #27272a;
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.topo-secao {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.barra-voltar {
+    position: sticky;
+    top: 16px;
+    z-index: 20;
+    margin-bottom: 20px;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.galeria img {
+    height: 230px;
+    width: auto;
+    max-width: 100%;
+    border-radius: 14px;
+    border: 1px solid #27272a;
+    transition: 0.4s;
+}
+
+.galeria img:hover {
+    border-color: #10b981;
+    transform: scale(1.04);
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    margin-top: 20px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #27272a;
+}
+
+th {
+    background-color: #1c1c22;
+    color: #f4f4f5;
+    text-align: left;
+    padding: 14px 18px;
+    font-size: 15px;
+    border-bottom: 1px solid #27272a;
+}
+
+td {
+    background-color: #141418;
+    color: #a1a1aa;
+    padding: 14px 18px;
+    border-bottom: 1px solid #27272a;
+    transition: 0.3s;
+}
+
+tr:hover td {
+    background-color: #1c1c24;
+    color: #f4f4f5;
+}
+
+.caixas-home {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.caixa-auto {
+    width: 460px;
+    max-width: 100%;
+    height: 120px;
+    border: 1px solid #3b82f6;
+    border-radius: 16px;
+    background-color: #141418;
+    color: #e4e4e7;
+    padding: 18px;
+    overflow: auto;
+    transition: 0.4s;
+}
+
+.caixa-auto:hover {
+    border-color: #10b981;
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px rgba(59, 130, 246, 0.2);
+}
+
+.caixa-visible {
+    width: 460px;
+    max-width: 100%;
+    height: 120px;
+    border: 1px solid #10b981;
+    border-radius: 16px;
+    background-color: #141418;
+    color: #e4e4e7;
+    padding: 18px;
+    overflow: auto;
+    transition: 0.4s;
+}
+
+.caixa-visible:hover {
+    border-color: #3b82f6;
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.2);
+}
+
+.botao {
+    width: 125px;
+    height: 48px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 12px;
+    border: 1px solid #3b82f6;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-size: 15px;
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.35);
+    transition: 1s;
+    cursor: pointer;
+}
+
+.botao:hover {
+    border-radius: 12px;
+    border: 1px solid #10b981;
+    background-color: #10b981;
+    color: #09090b;
+    box-shadow: 0 10px 24px rgba(16, 185, 129, 0.4);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.botaoa {
+    padding: 12px 22px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 12px;
+    border: 1px solid #3b82f6;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-size: 15px;
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.35);
+    transition: 1s;
+    position: relative;
+    cursor: pointer;
+}
+
+.botaoa:hover {
+    font-size: 50px;
+    background-color: #10b981;
+    border-color: #10b981;
+    color: #09090b;
+    box-shadow: 0 10px 24px rgba(16, 185, 129, 0.4);
+}
+
+.botaob {
+    width: 125px;
+    height: 48px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 12px;
+    border: 1px solid #3b82f6;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-size: 15px;
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.35);
+    transition: 1s;
+    cursor: pointer;
+}
+
+.botaob:hover {
+    border-radius: 0;
+    border: 1px solid #f4f4f5;
+    background-color: #2563eb;
+    color: #ffffff;
+    transition: 1s;
+}
+
+.botaoc {
+    width: 125px;
+    height: 48px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 0;
+    border: 1px solid #3b82f6;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-size: 15px;
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.35);
+    transition: 1s;
+    cursor: pointer;
+}
+
+.botaoc:hover {
+    opacity: 0.3;
+    border-radius: 0;
+    border: 1px solid #f4f4f5;
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+@keyframes piscar {
+    0% {
+        opacity: 1;
+        border-color: #3b82f6;
+    }
+    50% {
+        opacity: 0.35;
+        border-color: #10b981;
+    }
+    100% {
+        opacity: 1;
+        border-color: #3b82f6;
+    }
+}
+
+a[href="curriculo.html"] {
+    animation: piscar 1.2s infinite;
+    transition: 0.4s;
+}
+
+a[href="curriculo.html"]:hover {
+    background-color: #10b981;
+    border-color: #10b981;
+    color: #09090b;
+    font-size: 17px;
+}
+
+.botao:active,
+.botaoa:active,
+.botaob:active,
+.botaoc:active,
+.caixa:active,
+a[href="curriculo.html"]:active {
+    transform: translateY(3px) scale(0.94);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    padding: 36px 24px;
+}
+
+.exemplo {
+    width: 270px;
+    min-height: 280px;
+    background-color: #1c1c24;
+    color: #f4f4f5;
+    border: 1px solid #27272a;
+    padding: 24px;
+    border-radius: 16px;
+    transition: 0.5s;
+    position: relative;
+}
+
+.exemplo:hover {
+    transform: scale(1.3);
+    border-color: #10b981;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    z-index: 10;
+}
+
+.centro-caixa {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 24px 0;
+}
+
+.caixa {
+    width: 150px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #10b981;
+    border-radius: 12px;
+    transition: 2s;
+    text-align: center;
+    background-color: #141418;
+    cursor: pointer;
+}
+
+.caixa a {
+    color: #f4f4f5;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.caixa:hover {
+    transform: rotate(-15deg);
+    background-color: #10b981;
+}
+
+.caixa:hover a {
+    color: #09090b;
+}
+
+.receitas-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.receita {
+    flex: 1 1 280px;
+    background-color: #141418;
+    border: 1px solid #27272a;
+    border-radius: 18px;
+    padding: 24px;
+    transition: 0.4s;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.receita:hover {
+    border-color: #10b981;
+    transform: scale(1.02);
+}
+
+footer {
+    position: fixed;
+    bottom: 16px;
+    right: 20px;
+    z-index: 30;
+    background-color: #141418;
+    border: 1px solid #27272a;
+    color: #a1a1aa;
+    border-radius: 14px;
+    padding: 12px 18px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+footer p {
+    margin-bottom: 0;
+}

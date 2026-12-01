@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #09090b;
+    color: #f4f4f5;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    padding: 32px 20px;
+}
+
+.pagina {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.barra-voltar {
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 36px;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: #10b981;
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+h3 {
+    color: #3b82f6;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #a1a1aa;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #27272a;
+    margin: 28px 0;
+}
+
+.foto {
+    background-color: #141418;
+    border: 1px solid #27272a;
+    border-radius: 20px;
+    padding: 32px;
+    text-align: center;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.gostos {
+    background-color: #141418;
+    border: 1px solid #27272a;
+    border-radius: 20px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+}
+
+ol {
+    padding-left: 22px;
+    color: #e4e4e7;
+    font-size: 17px;
+}
+
+ol li {
+    padding: 8px 0;
+    border-bottom: 1px solid #27272a;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.galeria img {
+    height: 240px;
+    width: auto;
+    max-width: 100%;
+    border-radius: 14px;
+    border: 1px solid #27272a;
+    transition: 0.4s;
+}
+
+.galeria img:hover {
+    border-color: #10b981;
+    transform: scale(1.04);
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
+}
+
+.botao {
+    width: 125px;
+    height: 48px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 12px;
+    border: 1px solid #3b82f6;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-size: 15px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.botao:hover {
+    border: 1px solid #10b981;
+    background-color: #10b981;
+    color: #09090b;
+}
